@@ -14,3 +14,23 @@ code {
 .nav-item{
   margin-left: 35px;
 }
+#supportHero{
+  background-color: rgb(56,126,209);
+  color: white;
+}
+#supportHero a{
+  color: white;
+}
+#supportWrapper{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 160px;
+}
+#supportHero input{
+  padding: 17px 45px;
+  width: 100%;
+  font-size: 20px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 5px;
+}
